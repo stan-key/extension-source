@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "snapshotId": "ebf315c740f90f685866cdb8fc225175a39da1ff60a6f49627e3e903564952d3",
+  "generatedAt": "2026-12-18T08:50:24.122Z",
+  "releaseTag": "latest",
+  "auditToolVersion": "1.0.0",
+  "publisherVersion": "2.1.11",
+  "browsers": {
+    "chrome": {
+      "version": "2.1.11",
+      "providerStatus": "submission-succeeded",
+      "sourceDirectory": "extension/chrome",
+      "manifest": "extension/chrome/manifest.json",
+      "manifestSha256": "782f1d10f1b5178c256136e63bdeb7931c899a358118ba9768701071d2416017",
+      "artifactName": "stan-chrome-2.1.11.zip",
+      "sha256": "dc64ec68ac40c0603c7e5a6d00a49ac0d0774f64cc28926f740afbe4f1916da4",
+      "sourceSha256": "d1ff2dd74824e35479fc1ddbd349b43465555b831430ba154e230c14d22e3f00",
+      "sourceSnapshotId": "de632834b5b970adba26b78685cb5687ca4a2337d77838b54a2cdcc5ff43a939",
+      "submittedAt": null,
+      "provenance": {
+        "schemaVersion": 1,
+        "provider": "chrome-web-store",
+        "event": "submission-succeeded",
+        "sourceSha": "30969bb0fa8dd36d7207e83dbdb7db0ed3ea124e",
+        "version": "2.1.11",
+        "submissionState": "PENDING_REVIEW",
+        "publishType": "DEFAULT_PUBLISH",
+        "artifactName": "stan-chrome-2.1.11.zip",
+        "artifactSha256": "dc64ec68ac40c0603c7e5a6d00a49ac0d0774f64cc28926f740afbe4f1916da4"
+      }
+    },
+    "firefox": {
+      "version": "2.1.11",
+      "providerStatus": "listed-signature-succeeded",
+      "sourceDirectory": "extension/firefox",
+      "manifest": "extension/firefox/manifest.json",
+      "manifestSha256": "836372d962f043c1d004cb7836a9bfc07b3453610874ba67420b9ac6954dd834",
+      "artifactName": "stan-firefox-2.1.11.xpi",
+      "sha256": "26072a8daa9896a6c64580d8b07516c6faffe707974ab8c217f2c8abcf921ce8",
+      "sourceSha256": "ed9240fa68c7c1dcd3a4ce221cca933d161025e46816aa1fc298986d61f143e7",
+      "sourceSnapshotId": "e0abf7197fc7a522d6b4c072960973b5cd82859289a05edadac73b7992ff7dd2",
+      "submittedAt": null,
+      "provenance": {
+        "schemaVersion": 1,
+        "provider": "amo",
+        "event": "listed-signature-succeeded",
+        "sourceSha": "30969bb0fa8dd36d7207e83dbdb7db0ed3ea124e",
+        "version": "2.1.11",
+        "channel": "listed",
+        "candidateSha256": "fa45874cdbecd26f8f1b35788c3bedf2ae475026b17ae2148927cd03c4b3ba9f",
+        "signedArtifactName": "stan-firefox-2.1.11.xpi",
+        "signedSha256": "26072a8daa9896a6c64580d8b07516c6faffe707974ab8c217f2c8abcf921ce8",
+        "sourceArchivePublished": false
+      }
+    },
+    "safari": {
+      "version": "2.1.11",
+      "providerStatus": "submit-for-review-succeeded",
+      "sourceDirectory": "extension/safari",
+      "manifest": "extension/safari/manifest.json",
+      "manifestSha256": "8abb289ad6e04c73eadbf9c784d6b1b6dabaee49ff6432e06609510c11a015dd",
+      "artifactName": "stan-safari-webextension-2.1.11.zip",
+      "sha256": "6f6129ee8da22f874b0f6f1695f7828919cf459a7fd6b73e87a44770050daf25",
+      "sourceSha256": "4faf7dfccce3cac8d69c80a25e79820434edd48bba3ce10d181486e762d9f2ca",
+      "sourceSnapshotId": "9cca08d0d3708d6b839c77ef780db543497978041eb6829e7605b958c628868e",
+      "submittedAt": null,
+      "provenance": {
+        "schemaVersion": 1,
+        "provider": "app-store-connect",
+        "event": "submit-for-review-succeeded",
+        "sourceSha": "0ba3dd2ec181d53919b705cec95f0b2ff8f8d43a",
+        "marketingVersion": "2.1.11",
+        "buildNumber": "2192",
+        "platforms": [
+          {
+            "platform": "IOS",
+            "state": "WAITING_FOR_REVIEW",
+            "buildNumber": "2192"
+          },
+          {
+            "platform": "MAC_OS",
+            "state": "WAITING_FOR_REVIEW",
+            "buildNumber": "2192"
+          }
+        ],
+        "safariArtifact": {
+          "artifactName": "stan-safari-webextension-2.1.11.zip",
+          "artifactSha256": "6f6129ee8da22f874b0f6f1695f7828919cf459a7fd6b73e87a44770050daf25"
+        },
+        "submitted": true
+      }
+    }
+  },
+  "releaseUrl": "https://github.com/stan-key/extension-source/releases/latest"
+}
