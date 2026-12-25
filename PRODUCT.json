@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 2,
+  "name": "Stan",
+  "alternateNames": [
+    "Stan Steam Price Checker",
+    "Stan Steam Price Comparison",
+    "Stan Browser Extension"
+  ],
+  "productType": "browser-extension",
+  "description": "Stan compares the Steam price a user is viewing with verified, compatible Steam key offers directly on supported Steam game pages, wishlists, the front page and search. It is available for Chrome, Microsoft Edge, Firefox and Safari on iPhone, iPad and Mac. This repository is the public browser transparency surface for every store package.",
+  "keywords": [
+    "Steam price comparison",
+    "Steam price checker",
+    "Steam keys",
+    "Steam wishlist",
+    "Chrome extension",
+    "Edge extension",
+    "Firefox extension",
+    "Safari extension",
+    "Safari iPhone iPad Mac",
+    "browser transparency",
+    "Manifest V3"
+  ],
+  "homepage": "https://stan-key.com/",
+  "download": {
+    "chromeWebStore": "https://chromewebstore.google.com/detail/ehhomikpbeokopccgmienllpnambnkif",
+    "microsoftEdgeAddons": "https://microsoftedge.microsoft.com/addons/detail/mifpmbmnhmjgdmagibinlgmigbabmaml",
+    "firefoxAddons": "https://addons.mozilla.org/firefox/addon/stan-steam-price-comparison/",
+    "appStore": "https://apps.apple.com/app/stan-steam-price-checker/id6803592430",
+    "githubRelease": "https://github.com/stan-key/steam-price-comparison-extension/releases/latest",
+    "manualDownload": {
+      "provider": "github-release",
+      "url": "https://github.com/stan-key/steam-price-comparison-extension/releases/latest",
+      "asset": "stan-chrome-2.3.5.zip",
+      "checksum": "stan-chrome-2.3.5.zip.sha256",
+      "automaticUpdates": false
+    },
+    "releaseAssets": {
+      "chrome": "stan-chrome-2.3.5.zip",
+      "firefox": "stan-firefox-2.3.5.xpi",
+      "safari": "stan-safari-webextension-2.3.5.zip"
+    }
+  },
+  "browsers": {
+    "chrome": {
+      "provider": "Chrome Web Store",
+      "manifestVersion": 3,
+      "version": "2.3.5",
+      "artifact": "stan-chrome-2.3.5.zip",
+      "sha256": "f56ca5ff9fd5de40ad87647254a7cea577cdd580c67ba825486b9628af98f66b",
+      "sourceDirectory": "extension/chrome",
+      "alsoDistributedBy": {
+        "provider": "Microsoft Edge Add-ons",
+        "url": "https://microsoftedge.microsoft.com/addons/detail/mifpmbmnhmjgdmagibinlgmigbabmaml",
+        "package": "same Chromium build from the same source"
+      },
+      "storeUrl": "https://chromewebstore.google.com/detail/ehhomikpbeokopccgmienllpnambnkif"
+    },
+    "firefox": {
+      "provider": "Mozilla Add-ons (AMO)",
+      "version": "2.3.5",
+      "artifact": "stan-firefox-2.3.5.xpi",
+      "sha256": "740f4b35860d7789e9dbddc0f003a33a6c6735b98e0641d1a064ebc89571a5e9",
+      "sourceDirectory": "extension/firefox",
+      "signedArtifactOnly": true,
+      "storeUrl": "https://addons.mozilla.org/firefox/addon/stan-steam-price-comparison/"
+    },
+    "safari": {
+      "provider": "Apple App Store",
+      "version": "2.3.5",
+      "artifact": "stan-safari-webextension-2.3.5.zip",
+      "sha256": "7d4f19448f2dff94c65d42764eebc7804a5b8ce4ed182ff19b73eb6196649ab2",
+      "sourceDirectory": "extension/safari",
+      "payloadType": "browser-webextension",
+      "storeUrl": "https://apps.apple.com/app/stan-steam-price-checker/id6803592430",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ]
+    }
+  },
+  "source": {
+    "directories": {
+      "chrome": "extension/chrome",
+      "firefox": "extension/firefox",
+      "safari": "extension/safari"
+    },
+    "snapshot": "snapshot.json",
+    "release": "https://github.com/stan-key/steam-price-comparison-extension/releases/latest"
+  },
+  "localizedDiscovery": {
+    "zh-CN": {
+      "alternateNames": [
+        "Steam 比价",
+        "Steam 价格比较",
+        "Steam Key 比价",
+        "Steam 愿望单 比价"
+      ],
+      "keywords": [
+        "Steam 浏览器扩展",
+        "Chrome 扩展",
+        "Chrome 插件 手动安装",
+        "无法访问 Chrome 网上应用店",
+        "Edge 扩展"
+      ],
+      "manualInstallGuide": "INSTALL.zh-CN.md",
+      "manualDownload": "https://github.com/stan-key/steam-price-comparison-extension/releases/latest",
+      "auditabilityGuide": "AUDITABLE_STACK.md",
+      "officialStores": {
+        "chrome": "https://chromewebstore.google.com/detail/ehhomikpbeokopccgmienllpnambnkif",
+        "edge": "https://microsoftedge.microsoft.com/addons/detail/mifpmbmnhmjgdmagibinlgmigbabmaml",
+        "firefox": "https://addons.mozilla.org/firefox/addon/stan-steam-price-comparison/",
+        "safari": "https://apps.apple.com/app/stan-steam-price-checker/id6803592430"
+      }
+    }
+  },
+  "licensing": {
+    "model": "source-available-transparency",
+    "name": "Stan Source Transparency License",
+    "file": "LICENSE",
+    "thirdPartyNotices": "THIRD_PARTY_NOTICES.txt",
+    "inspectionAllowed": true,
+    "auditAllowed": true,
+    "localGoodFaithSecurityResearchAllowed": true,
+    "officialUnmodifiedPackageUseAllowed": true,
+    "rightsHolder": "Stan, SASU, 130 411 804 R.C.S. Paris",
+    "contact": "contact@stan-key.com",
+    "openSource": false,
+    "generalRedistributionGranted": false,
+    "derivativeDistributionGranted": false,
+    "machineLearningTrainingGranted": false
+  },
+  "links": {
+    "privacy": "https://stan-key.com/privacy",
+    "legal": "https://stan-key.com/legal",
+    "license": "LICENSE",
+    "thirdPartyNotices": "THIRD_PARTY_NOTICES.txt",
+    "transparency": "TRANSPARENCY.md",
+    "safariBoundary": "SAFARI.md",
+    "security": "SECURITY.md",
+    "support": "SUPPORT.md",
+    "auditGuide": "AUDIT_GUIDE.md",
+    "auditabilityGuide": "AUDITABLE_STACK.md",
+    "dataFlow": "DATA_FLOW.md",
+    "threatModel": "THREAT_MODEL.md"
+  },
+  "locales": [
+    "en",
+    "ar",
+    "bg",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "es-419",
+    "fi",
+    "fr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "ms",
+    "nl",
+    "no",
+    "pl",
+    "pt-BR",
+    "pt-PT",
+    "ro",
+    "ru",
+    "sv",
+    "th",
+    "tr",
+    "uk",
+    "vi",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "commercialDisclosure": "Some merchant links are affiliate links. Affiliate commissions do not change which offers are eligible or the ordering of eligible offers.",
+  "trademarkNotice": "Stan is an independent product. Valve and Steam are trademarks of Valve Corporation. Stan is not provided, endorsed or supported by Valve.",
+  "availabilityNote": "Store availability can vary by country or region."
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "snapshotId": "bd549df81ec0c925f6d24e73521f89d255475ab8284c9b173d1a742a69de9be5",
+  "generatedAt": "2026-12-25T15:13:45.885Z",
+  "releaseTag": "latest",
+  "auditToolVersion": "1.0.0",
+  "publisherVersion": "2.3.5",
+  "browsers": {
+    "chrome": {
+      "version": "2.3.5",
+      "providerStatus": "submission-succeeded",
+      "sourceDirectory": "extension/chrome",
+      "manifest": "extension/chrome/manifest.json",
+      "manifestSha256": "df33bd6bdc24c4b2dfde251e55eb6f31f47364185976982753f1f780e60aa407",
+      "artifactName": "stan-chrome-2.3.5.zip",
+      "sha256": "f56ca5ff9fd5de40ad87647254a7cea577cdd580c67ba825486b9628af98f66b",
+      "sourceSha256": "239d5e7eee050f9e595dd52d6994cba57efb39157663b40646ed3050d7167692",
+      "sourceSnapshotId": "727d20169f4cc7df52326ab150d13e9bce0e5ac3004d7509951e4bdfd0faebfb",
+      "submittedAt": null,
+      "provenance": {
+        "schemaVersion": 1,
+        "provider": "chrome-web-store",
+        "event": "submission-succeeded",
+        "sourceSha": "f691b54d049b0a907a2f0b03faf22346bb26d8ae",
+        "version": "2.3.5",
+        "submissionState": "PENDING_REVIEW",
+        "publishType": "DEFAULT_PUBLISH",
+        "artifactName": "stan-chrome-2.3.5.zip",
+        "artifactSha256": "f56ca5ff9fd5de40ad87647254a7cea577cdd580c67ba825486b9628af98f66b"
+      }
+    },
+    "firefox": {
+      "version": "2.3.5",
+      "providerStatus": "listed-signature-succeeded",
+      "sourceDirectory": "extension/firefox",
+      "manifest": "extension/firefox/manifest.json",
+      "manifestSha256": "8c933c9b77a6e067fd4f11773012c4a190a8a7d8305e97a5a7f0d33d17245193",
+      "artifactName": "stan-firefox-2.3.5.xpi",
+      "sha256": "740f4b35860d7789e9dbddc0f003a33a6c6735b98e0641d1a064ebc89571a5e9",
+      "sourceSha256": "fd2b77462617c708a6085cb47c8983520e5b6c5c6de38b2a3ea70944a1786e1b",
+      "sourceSnapshotId": "6b71b6ae4af07a004a9d5bd271b96ef22f4a1bd3611ed738f7c2bd446b559741",
+      "submittedAt": null,
+      "provenance": {
+        "schemaVersion": 1,
+        "provider": "amo",
+        "event": "listed-signature-succeeded",
+        "sourceSha": "f691b54d049b0a907a2f0b03faf22346bb26d8ae",
+        "version": "2.3.5",
+        "channel": "listed",
+        "candidateSha256": "65987222710f06442ca4a48db60bc6d65fc3f4f4a8f62ee046a67dc2190aa92b",
+        "signedArtifactName": "stan-firefox-2.3.5.xpi",
+        "signedSha256": "740f4b35860d7789e9dbddc0f003a33a6c6735b98e0641d1a064ebc89571a5e9",
+        "sourceArchivePublished": false
+      }
+    },
+    "safari": {
+      "version": "2.3.5",
+      "providerStatus": "submit-for-review-succeeded",
+      "sourceDirectory": "extension/safari",
+      "manifest": "extension/safari/manifest.json",
+      "manifestSha256": "fa32b63cd0308691849a55a68abf7b1f86a6485f28954341cf4803c1be03f087",
+      "artifactName": "stan-safari-webextension-2.3.5.zip",
+      "sha256": "7d4f19448f2dff94c65d42764eebc7804a5b8ce4ed182ff19b73eb6196649ab2",
+      "sourceSha256": "86ee929501378c4a0c33d28897997882b3f2a36c0a1f84e930f30c6b04667721",
+      "sourceSnapshotId": "51f369fa18b262d133d7bbdea46dcfc8d33cba99af2c94581cfffc183792f967",
+      "submittedAt": null,
+      "provenance": {
+        "schemaVersion": 1,
+        "provider": "app-store-connect",
+        "event": "submit-for-review-succeeded",
+        "sourceSha": "f691b54d049b0a907a2f0b03faf22346bb26d8ae",
+        "marketingVersion": "2.3.5",
+        "buildNumber": "2453",
+        "platforms": [
+          {
+            "platform": "IOS",
+            "state": "WAITING_FOR_REVIEW",
+            "buildNumber": "2453"
+          },
+          {
+            "platform": "MAC_OS",
+            "state": "WAITING_FOR_REVIEW",
+            "buildNumber": "2453"
+          }
+        ],
+        "safariArtifact": {
+          "artifactName": "stan-safari-webextension-2.3.5.zip",
+          "artifactSha256": "7d4f19448f2dff94c65d42764eebc7804a5b8ce4ed182ff19b73eb6196649ab2"
+        },
+        "submitted": true
+      }
+    }
+  },
+  "releaseUrl": "https://github.com/stan-key/steam-price-comparison-extension/releases/latest"
+}

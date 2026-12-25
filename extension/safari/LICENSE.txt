@@ -1,0 +1,107 @@
+Stan Source Transparency License 1.1
+
+Copyright (c) 2026 Stan. All rights reserved.
+
+Rights holder: Stan, a French one-person simplified joint-stock company (SASU) with share capital of EUR 2,000.00, registered under number 130 411 804 R.C.S. Paris, with its registered office at 8 bis rue Abel, 75012 Paris, France ("Stan"). Licensing and legal contact: contact@stan-key.com.
+
+This license applies only to material in the Stan browser-extension package for which Stan owns or controls the applicable copyright ("Stan Material"). Third-party components are excluded from the Stan Material and remain subject to their own licenses, as identified in THIRD_PARTY_NOTICES.txt.
+
+By exercising any permission granted below, you accept this license. Public availability of the Stan Material is not a waiver of any right and does not place it in the public domain.
+
+1. Purpose
+
+The Stan Material is made available so users, reviewers and security researchers can inspect what the browser extension does, verify the package they install, and use the official extension without granting broader rights to commercially reuse or redistribute Stan's software.
+
+This is a source-available transparency license. It is not an open-source license and is not intended to satisfy the Open Source Definition.
+
+2. Permission to inspect and audit
+
+Stan grants you a worldwide, non-exclusive, non-transferable, royalty-free permission to:
+
+(a) access, read, inspect and analyze the Stan Material;
+(b) make local copies reasonably necessary for inspection, auditing, integrity verification, compatibility testing or good-faith security research;
+(c) make local modifications solely for testing, debugging, interoperability evaluation or good-faith security research, provided those modified copies are not distributed or made available to third parties; and
+(d) view and fork the official repository within GitHub, to the extent GitHub's Terms of Service require for public repositories, solely to inspect, review or report issues. A fork carries no additional right: it must keep this license and all notices, and it may not be packaged, released or offered as a product.
+
+3. Permission to install and use official builds
+
+Stan grants you a worldwide, non-exclusive, non-transferable, royalty-free permission to install and run an unmodified official Stan browser-extension package on devices you control, for personal or internal business use.
+
+An "official Stan browser-extension package" means a package distributed by Stan through an official store, stan-key.com, or the stan-key/steam-price-comparison-extension GitHub repository and corresponding to a published Stan release or snapshot.
+
+4. Restrictions
+
+Except for the permissions expressly granted above, and except to the extent applicable mandatory law provides otherwise, you may not without Stan's prior written permission:
+
+(a) publish, mirror, redistribute, sublicense, sell, rent, lease or otherwise provide the Stan Material or an official Stan browser-extension package to third parties;
+(b) distribute, publish or operate a modified, translated, ported or derivative version of the Stan Material, or submit it to any browser extension store, app store or package registry;
+(c) copy or adapt the Stan Material, including its code, interface texts, visual design or structure, to create, operate or materially assist a competing or substantially similar browser extension, product or service;
+(d) remove, obscure or alter copyright, license, attribution, trademark, provenance, integrity or third-party notices;
+(e) represent any modified, copied or independently distributed software as Stan or as an official Stan release;
+(f) use Stan names, logos or trademarks except as reasonably necessary to identify Stan when discussing, reviewing or reporting on the software;
+(g) circumvent technical access controls, authentication, rate limits or security measures of Stan services, or use the Stan Material to obtain unauthorized access to systems or data;
+(h) decompile, disassemble, deobfuscate or otherwise reverse engineer the Stan Material beyond the inspection, testing and security research permitted by sections 2 and 5, in particular to reproduce the software or to reconstruct Stan services, selection rules or data;
+(i) operate a client, script or service that uses Stan's programming interfaces as its own data source; or
+(j) use the Stan Material as training data, fine-tuning data, evaluation corpus or a dataset for a machine-learning or generative-AI model, except for ordinary search/indexing needed to locate or retrieve this repository or where such restriction is prohibited by mandatory law.
+
+Stan expressly reserves all rights in the Stan Material against text and data mining, including for the purposes of Article 4(3) of Directive (EU) 2019/790. This reservation does not affect mining for scientific research permitted by mandatory law.
+
+No permission is granted to scrape, extract, reproduce or exploit data made available through any Stan service except as expressly allowed by that service's applicable terms or by mandatory law.
+
+5. Good-faith security research
+
+The inspection and local-testing permissions above include good-faith security research. They do not authorize accessing another person's account or data, degrading service for other users, destructive testing against production systems, social engineering, malware distribution or extortion.
+
+Security-sensitive findings should be reported through the private channel described in SECURITY.md when that document is available with the package or repository.
+
+6. Third-party software and fonts
+
+Third-party code, fonts and other materials included with the extension are licensed by their respective copyright holders under their respective terms. Nothing in this license restricts rights granted to you directly by those third-party licenses.
+
+If this license conflicts with an applicable third-party license for a third-party component, the third-party license controls for that component.
+
+7. No rights in other Stan technology
+
+This license grants rights only in the Stan Material actually included with the browser-extension package or repository. No rights are granted in any other Stan software, services, APIs, data, trademarks or technology merely because the extension interoperates with them or refers to them.
+
+8. Ownership and reservation of rights
+
+The Stan Material is licensed, not sold. Stan and its licensors retain all right, title and interest in the Stan Material. All rights not expressly granted by this license are reserved.
+
+No patent, trademark, trade-secret or other intellectual-property license is granted by implication, estoppel or otherwise.
+
+No assignment of copyright results from access to, use of or contribution to the repository. Stan does not accept code contributions without a prior written agreement. If you send Stan a suggestion or a report, Stan may use it freely to improve its products, without any obligation to you.
+
+9. Termination and enforcement
+
+Your permissions under this license terminate automatically if you materially violate it. If the violation was unintentional and is your first, your permissions are restored if you fully cure it within 30 days after you first become aware of it, unless Stan has notified you that the license remains terminated. This cure period does not apply to redistribution, store publication, commercial reuse or impersonation of Stan; in those cases permissions are restored only by Stan's written agreement.
+
+On termination you must stop using the Stan Material, delete your copies and withdraw anything you made available to third parties. Stan may ask hosting services, stores and registries to remove infringing material, and may seek any remedy available by law. A delay in enforcing a right is not a waiver of it.
+
+Termination does not affect third-party rights granted under applicable third-party licenses.
+
+10. Disclaimer
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE STAN MATERIAL AND OFFICIAL PACKAGES ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, STAN WILL NOT BE LIABLE UNDER THIS LICENSE FOR INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOSS OF DATA, PROFITS, REVENUE OR BUSINESS OPPORTUNITY, ARISING FROM USE OF OR INABILITY TO USE THE STAN MATERIAL.
+
+Nothing in this section excludes or limits liability that cannot lawfully be excluded or limited.
+
+11. Mandatory law
+
+Nothing in this license is intended to restrict rights that cannot lawfully be restricted, including any mandatory rights relating to interoperability, to observing, studying or testing the functioning of a program (Articles 5(3) and 6 of Directive 2009/24/EC), security research, consumer protection or statutory exceptions to copyright.
+
+If a provision is unenforceable, it should be enforced to the maximum extent permitted while the remaining provisions continue in effect.
+
+12. Governing law and jurisdiction
+
+This license is governed by French law. Subject to mandatory rules of jurisdiction, the competent courts of Paris, France have exclusive jurisdiction over disputes relating to it. If you are a consumer, you keep the protection of the mandatory law of your country of residence and the right to bring proceedings before the courts that law designates.
+
+13. Versions
+
+This license applies to each package or repository snapshot that includes it. Copies published with an earlier version remain subject to the version they include.
+
+14. Additional permission
+
+Stan may grant additional permissions in writing. A separate commercial, partnership or contribution agreement may supersede this license for the parties and material it expressly covers.
